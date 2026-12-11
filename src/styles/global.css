@@ -1,0 +1,27 @@
+/* ------- RESET ------- */
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* -------- Variáveis --------*/
+:root{
+    --color-green900: #15291e;
+    --color-green800: #1d3a2a;
+    --color-green700: #2a4d39;
+    --color-cream: #f5f0e4;
+    --color-beige: #e6dcc6;
+    --color-gold: #c9a45c;
+    --color-red: #b3392f;
+    --color-text: #2b2b2b;
+    --color-white: #ffffff;
+
+    --font-title: "Cormorant Garamond", serif;
+    --font-body: "Montserrat", sans-serif;
+}

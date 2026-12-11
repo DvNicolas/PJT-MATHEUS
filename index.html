@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Matheus Maia Alvarez">
+    <meta name="description" content="Página da Trattoria Bella Vita, restaurante italiano. Projeto desenvolvido no curso do SENAI.">
+    <meta name="keywords" content="HTML, CSS, restaurante, italiano, cardápio">
+    <title>Trattoria Bella Vita</title>
+    <link rel="stylesheet" href="./src/styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ----------- Cabeçalho ----------- -->
+    <header>
+        <a href="#inicio" class="logo">Trattoria Bella Vita</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ----------- MAIN ----------- -->
+    <main id="inicio">
+        <h1>A Itália à sua mesa</h1>
+        <p>Massas artesanais, receitas de família e a verdadeira tradição italiana em cada prato.</p>
+    </main>
+
+    <!-- ----------- CARDÁPIO ----------- -->
+    <section class="section-menu" id="cardapio">
+        <h2>Cardápio</h2>
+        <span class="line"></span>
+        <a href="" class="link-menu">Ver cardápio</a>
+
+        <div class="menu-container">
+
+            <div class="menu-column">
+                <h3>Massas</h3>
+                <div class="menu-item">
+                    <h4>Carbonara</h4>
+                    <p>Spaghetti al dente ao guanciale crocante, pecorino romano e gema de ovo.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Tagliatelle al ragù</h4>
+                    <p>Massa fresca com ragù bolonhês cozido lentamente por 4 horas.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Ravioli de ricotta</h4>
+                    <p>Recheado com ricotta fresca e espinafre, ao molho de manteiga e sálvia.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Spaghetti alle vongole</h4>
+                    <p>Vôngole frescas, vinho branco, alho, azeite e salsinha.</p>
+                </div>
+            </div>
+
+            <div class="menu-column">
+                <h3>Pratos principais</h3>
+                <div class="menu-item">
+                    <h4>Vitello tonnato</h4>
+                    <p>Fatias de vitela com creme de atum, alcaparras e limão siciliano.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Risotto ai funghi</h4>
+                    <p>Arroz arbóreo cremoso com mix de cogumelos frescos e parmesão.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Filé à parmigiana</h4>
+                    <p>Filé empanado com molho de tomate artesanal e queijo gratinado.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Bistecchina al forno</h4>
+                    <p>Bisteca assada no forno a lenha com batatas rústicas e alecrim.</p>
+                </div>
+            </div>
+
+            <div class="menu-column">
+                <h3>Sobremesas</h3>
+                <div class="menu-item">
+                    <h4>Tiramisù</h4>
+                    <p>Clássico italiano com mascarpone, café e cacau em pó.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Panna cotta</h4>
+                    <p>Creme de baunilha com calda de frutas vermelhas.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Cannoli siciliano</h4>
+                    <p>Massa crocante recheada com ricota doce e gotas de chocolate.</p>
+                </div>
+                <div class="menu-item">
+                    <h4>Gelato do dia</h4>
+                    <p>Sabor artesanal preparado diariamente na casa.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ----------- NOSSA HISTÓRIA ----------- -->
+    <section class="section-about" id="sobre">
+        <img src="./src/assets/images/historia.jpg" alt="Chef preparando massa artesanal" loading="lazy">
+        <div class="about-content">
+            <h2>Nossa História</h2>
+            <p>Fundada em 1998 pela família Ricci, a Bella Vita nasceu do desejo de trazer a mesa as receitas das nonnas, feitas com calma e ingredientes frescos. Cada prato carrega uma história.</p>
+            <p>Atravessamos gerações com o amor e a dedicação de sempre. Por isso nada está a industrializado: A massa é feita todos os dias e o cardápio muda de acordo com a estação.</p>
+        </div>
+    </section>
+
+    <!-- ----------- RESERVAS ----------- -->
+    <section class="section-booking" id="reservas">
+        <h2>Reserve sua mesa</h2>
+        <span class="line"></span>
+
+        <form action="" method="post">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+            <label for="data">Data</label>
+            <input type="date" id="data" name="data" required>
+
+            <label for="horario">Horário</label>
+            <input type="time" id="horario" name="horario" required>
+
+            <label for="pessoas">Número de pessoas</label>
+            <input type="number" id="pessoas" name="pessoas" min="1" max="20" required>
+
+            <button type="submit">Confirmar reserva</button>
+        </form>
+    </section>
+
+    <!-- ----------- RODAPÉ ----------- -->
+    <footer id="contato">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h5>Endereço</h5>
+                <p>Rua dos Girassóis, 123 — Centro<br>São Paulo — SP</p>
+            </div>
+            <div class="footer-column">
+                <h5>Horário</h5>
+                <p>Terça a Sexta: 18h às 23h<br>Sábado e domingo: 12h às 23h<br>Segunda: fechado</p>
+            </div>
+            <div class="footer-column">
+                <h5>Contato</h5>
+                <p>(11) 98765-4321<br>reservas@trattoriabellavita.com</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Trattoria Bella Vita · Projeto Front-End SENAI</p>
+    </footer>
+
+</body>
+
+</html>
